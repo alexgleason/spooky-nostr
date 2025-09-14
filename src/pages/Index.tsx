@@ -26,6 +26,27 @@ const Index = () => {
             <p className="text-xl text-orange-800 dark:text-orange-300 max-w-2xl mx-auto">
               Share your Halloween thoughts, spooky stories, and connect with the Nostr community this Halloween season! 👻🦇
             </p>
+
+            {/* Toddler Timothy PDF Download */}
+            <div className="bg-gradient-to-r from-purple-600 to-orange-600 p-6 rounded-lg max-w-md mx-auto glow">
+              <div className="flex items-center justify-center space-x-3 mb-3">
+                <span className="text-3xl">📚</span>
+                <h3 className="text-xl font-bold text-white">Special Halloween Story!</h3>
+              </div>
+              <p className="text-white/90 mb-4 text-sm">
+                Download "Toddler Timothy" - a spooky Halloween tale for the community!
+              </p>
+              <a
+                href="/toddlertimothy.pdf"
+                download="toddlertimothy.pdf"
+                className="inline-flex items-center space-x-2 bg-white text-purple-700 px-6 py-3 rounded-lg font-semibold hover:bg-orange-100 transition-all duration-300 transform hover:scale-105"
+              >
+                <span>🎃</span>
+                <span>Download PDF</span>
+                <span>📄</span>
+              </a>
+            </div>
+
             <div className="flex justify-center space-x-4 text-3xl">
               <span className="animate-bounce">👻</span>
               <span className="animate-bounce" style={{ animationDelay: '0.2s' }}>🎃</span>

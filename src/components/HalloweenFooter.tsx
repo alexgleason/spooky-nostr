@@ -22,16 +22,16 @@ export function HalloweenFooter() {
               <span>🦇</span>
             </div>
           </div>
-          
+
           <div className="space-y-4">
             <h4 className="font-semibold text-orange-900 dark:text-orange-200">
               Spooky Links
             </h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <a 
-                  href="https://github.com/nostr-protocol/nostr" 
-                  target="_blank" 
+                <a
+                  href="https://github.com/nostr-protocol/nostr"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-orange-700 dark:text-orange-400 hover:text-orange-900 dark:hover:text-orange-200 transition-colors"
                 >
@@ -39,9 +39,9 @@ export function HalloweenFooter() {
                 </a>
               </li>
               <li>
-                <a 
-                  href="https://nostr.how" 
-                  target="_blank" 
+                <a
+                  href="https://nostr.how"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-orange-700 dark:text-orange-400 hover:text-orange-900 dark:hover:text-orange-200 transition-colors"
                 >
@@ -49,9 +49,9 @@ export function HalloweenFooter() {
                 </a>
               </li>
               <li>
-                <a 
-                  href="https://github.com" 
-                  target="_blank" 
+                <a
+                  href="https://github.com"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-orange-700 dark:text-orange-400 hover:text-orange-900 dark:hover:text-orange-200 transition-colors"
                 >
@@ -60,7 +60,7 @@ export function HalloweenFooter() {
               </li>
             </ul>
           </div>
-          
+
           <div className="space-y-4">
             <h4 className="font-semibold text-orange-900 dark:text-orange-200">
               Community
@@ -77,9 +77,19 @@ export function HalloweenFooter() {
                 </span>
               </li>
               <li>
-                <a 
-                  href="https://soapbox.pub/mkstack" 
-                  target="_blank" 
+                <a
+                  href="/toddlertimothy.pdf"
+                  download="toddlertimothy.pdf"
+                  className="text-orange-700 dark:text-orange-400 hover:text-orange-900 dark:hover:text-orange-200 transition-colors flex items-center space-x-1"
+                >
+                  <span>📚</span>
+                  <span>Download Toddler Timothy PDF</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://soapbox.pub/mkstack"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-orange-700 dark:text-orange-400 hover:text-orange-900 dark:hover:text-orange-200 transition-colors"
                 >
@@ -89,7 +99,7 @@ export function HalloweenFooter() {
             </ul>
           </div>
         </div>
-        
+
         <div className="border-t border-orange-200 dark:border-orange-700 mt-8 pt-6 text-center">
           <p className="text-sm text-orange-600 dark:text-orange-400">
             👻 Made with spooky love for Halloween 2025 🦇
